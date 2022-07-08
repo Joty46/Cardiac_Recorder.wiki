@@ -7,6 +7,6 @@ Welcome to the Cardiac_Recorder wiki!
 
 
 # Project Part
-* [UML](https://github.com/Joty46/Cardiac_Recorder/wiki/UML)
-* [UI_Mockup](https://github.com/Joty46/Cardiac_Recorder/wiki/UI_Mockup)
-* [StoryBoard](https://github.com/Joty46/Cardiac_Recorder/wiki/StoryBoard)
+* [UML](https://github.com/Joty46/Cardiac_Recorder/tree/main/UML)
+* [UI_Mockup](https://github.com/Joty46/Cardiac_Recorder/tree/main/UI_Mockup)
+* [StoryBoard](https://github.com/Joty46/Cardiac_Recorder/tree/main/StoryBoard)
